@@ -58,7 +58,7 @@ This is **global exploration**.
 
 In optimization theory this corresponds to:
 
-### ✔ Stochastic search
+### ✔ [Stochastic](https://ukb-dt.github.io/sgd/) search
 
 ### ✔ Simulated annealing
 
